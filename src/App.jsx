@@ -27,11 +27,11 @@ const FOR_AUTHORS = [
 ];
 
 const SHOTS = [
-  { src: '/captures/accueil.jpg', caption: 'Accueil : recherche, genres et reprise de lecture.' },
-  { src: '/captures/decouvrir.jpg', caption: 'Découvrir : genres, populaires et nouveautés.' },
-  { src: '/captures/profil-app.jpg', caption: 'Profil : rôles auteur et lecteur, abonnés et abonnements.' },
-  { src: '/captures/espace-auteur.jpg', caption: 'Espace auteur : livres, publications, lectures et collections.' },
-  { src: '/captures/fonctionnalites.jpg', caption: 'Lire, publier, découvrir, échanger et suivre.' },
+  { src: '/accueil.jpg', caption: 'Accueil : recherche, genres et reprise de lecture.' },
+  { src: '/decouvrir.jpg', caption: 'Découvrir : genres, populaires et nouveautés.' },
+  { src: '/profil-app.jpg', caption: 'Profil : rôles auteur et lecteur, abonnés et abonnements.' },
+  { src: '/espace-auteur.jpg', caption: 'Espace auteur : livres, publications, lectures et collections.' },
+  { src: '/fonctionnalites.jpg', caption: 'Lire, publier, découvrir, échanger et suivre.' },
 ];
 
 const LINKS = [
@@ -101,7 +101,7 @@ function HeroDevice() {
     <div className="hero-art" aria-hidden="false">
       <Sparkle className="spark twinkle" size={26} />
       <div className="device">
-        <img src="/captures/accueil.jpg" alt="Écran d'accueil de LITORA avec la recherche, les genres et la reprise de lecture" width="540" height="1200" />
+        <img src="/accueil.jpg" alt="Écran d'accueil de LITORA avec la recherche, les genres et la reprise de lecture" width="540" height="1200" />
       </div>
       <span className="float float-top"><Icon name="book" size={15} />Disponible hors ligne</span>
       <div className="resume">
